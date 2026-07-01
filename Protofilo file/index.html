@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammed Elhady Salah | Urban Portfolio</title>
+  <meta
+    name="description"
+    content="A bold personal portfolio for Muhammed Elhady Salah with graffiti-inspired visuals, animated tabbed pages, and an urban digital art identity."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Poppins:wght@300;400;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-mark">
+      <span class="preloader-tag">Loading the wall</span>
+      <strong>MES</strong>
+      <div class="preloader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <div class="noise" aria-hidden="true"></div>
+  <div class="page-scanlines" aria-hidden="true"></div>
+  <div class="bg-sticker bg-sticker-left" aria-hidden="true">RAW</div>
+  <div class="bg-sticker bg-sticker-right" aria-hidden="true">BOLD</div>
+  <div class="floating-shape shape-one float-layer" data-depth="14" aria-hidden="true"></div>
+  <div class="floating-shape shape-two float-layer" data-depth="22" aria-hidden="true"></div>
+  <div class="floating-shape shape-three float-layer" data-depth="28" aria-hidden="true"></div>
+
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="brand" href="#about" data-page-link="about" aria-label="Open About Me page">
+        <span class="brand-mark">MES</span>
+        <span class="brand-copy">
+          <strong>Muhammed Elhady Salah</strong>
+          <small>Urban portfolio experiment</small>
+        </span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-expanded="false"
+        aria-controls="siteNav"
+        aria-label="Toggle navigation"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+        <a href="#about" data-page-link="about" class="is-active">About Me</a>
+        <a href="#portfolio" data-page-link="portfolio">Portfolio</a>
+        <a href="#skills" data-page-link="skills">Skills</a>
+        <a href="#contact" data-page-link="contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="page-stage" id="pageStage">
+      <section class="page-panel is-active" id="about" data-page="about" aria-labelledby="aboutTitle">
+        <div class="panel-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Street-coded creative identity</p>
+            <p class="spray-note">loud visuals / sharp contrast / no boring templates</p>
+            <h1 class="hero-title glitch" id="aboutTitle" data-text="Muhammed Elhady Salah">
+              Muhammed Elhady Salah
+            </h1>
+            <p class="hero-lead">
+              I build visuals that feel like they were pulled from a wall full of posters, paint, and raw energy,
+              then cleaned just enough to hit hard on screen.
+            </p>
+
+            <div class="hero-actions">
+              <a class="button button-primary" href="#portfolio" data-page-link="portfolio">View My Work</a>
+              <a class="button button-secondary" href="#contact" data-page-link="contact">Let&apos;s Connect</a>
+            </div>
+
+            <div class="bio-grid">
+              <article class="info-card tilt-card reveal">
+                <span class="card-label">Age</span>
+                <strong>21 years old</strong>
+                <p>Born 07/02/2005</p>
+              </article>
+
+              <article class="info-card tilt-card reveal">
+                <span class="card-label">Education</span>
+                <strong>Artificial Intelligence Engineer</strong>
+                <p>At a Russian University (2023 - 2027)</p>
+              </article>
+
+              <article class="info-card tilt-card reveal">
+                <span class="card-label">Availability</span>
+                <strong>Remote + Part-time</strong>
+                <p>Available for remote and part-time work</p>
+              </article>
+            </div>
+          </div>
+
+          <aside class="hero-side">
+            <figure class="profile-frame tilt-card reveal">
+              <div class="profile-glow" aria-hidden="true"></div>
+              <img src="WhatsApp Image 2026-04-14 at 5.43.04 PM.jpeg" alt="Portrait of Muhammed Elhady Salah" />
+              <figcaption>
+                <span>Profile Drop</span>
+                <strong>Creative energy, urban mood, digital precision.</strong>
+              </figcaption>
+            </figure>
+
+            <article class="tag-cluster reveal">
+              <span>Graphic Design</span>
+              <span>Visual Storytelling</span>
+              <span>Motion Mood</span>
+              <span>Experimental Layouts</span>
+              <span>Black / White / Yellow</span>
+            </article>
+          </aside>
+        </div>
+
+        <div class="page-footer-strip reveal">
+          <span>creative tone</span>
+          <span>slight chaos</span>
+          <span>clean structure</span>
+          <span>urban graphics</span>
+          <span>digital art experience</span>
+        </div>
+      </section>
+
+      <section class="page-panel" id="portfolio" data-page="portfolio" aria-labelledby="portfolioTitle">
+        <div class="panel-head reveal">
+          <p class="eyebrow">Selected visual drops</p>
+          <h2 id="portfolioTitle">Portfolio / My Work</h2>
+          <p class="panel-copy">
+            Three horizontal portfolio rows with drag, swipe, and arrow controls so clients can move through the work smoothly on laptop and mobile.
+          </p>
+        </div>
+
+        <div class="portfolio-rows reveal" id="portfolioRows" aria-live="polite"></div>
+      </section>
+
+      <div class="campaign-modal" id="campaignModal" aria-hidden="true">
+        <div class="campaign-modal-overlay" id="campaignModalOverlay"></div>
+        <div class="campaign-modal-content">
+          <button class="campaign-modal-close" id="campaignModalClose" aria-label="Close modal">
+            <span></span>
+            <span></span>
+          </button>
+
+          <div class="campaign-modal-scroll">
+            <div class="campaign-modal-image">
+              <div class="campaign-modal-image-toolbar">
+                <span class="campaign-modal-image-meta" id="campaignModalImageMeta">01 / 01</span>
+                <div class="campaign-modal-image-actions">
+                  <button
+                    class="campaign-gallery-button"
+                    id="campaignModalPrev"
+                    type="button"
+                    aria-label="Show previous project image"
+                  >
+                    &#8592;
+                  </button>
+                  <button
+                    class="campaign-gallery-button"
+                    id="campaignModalNext"
+                    type="button"
+                    aria-label="Show next project image"
+                  >
+                    &#8594;
+                  </button>
+                </div>
+              </div>
+
+              <div
+                class="campaign-modal-gallery"
+                id="campaignModalGallery"
+                tabindex="0"
+                aria-label="Project gallery"
+              ></div>
+              <div class="campaign-modal-gallery-dots" id="campaignModalGalleryDots" aria-label="Gallery navigation"></div>
+            </div>
+
+            <div class="campaign-modal-body">
+              <h2 id="campaignModalTitle"></h2>
+              <p id="campaignModalDescription"></p>
+
+              <div class="campaign-modal-features">
+                <h3>Project Highlights</h3>
+                <ul id="campaignModalFeatures"></ul>
+              </div>
+
+              <div class="campaign-rating-section">
+                <div class="rating-header">
+                  <h3>Rating &amp; Comments</h3>
+                  <div class="rating-stars" id="campaignRatingStars">
+                    <button class="star" data-rating="1" title="Rate 1 star">&#9733;</button>
+                    <button class="star" data-rating="2" title="Rate 2 stars">&#9733;</button>
+                    <button class="star" data-rating="3" title="Rate 3 stars">&#9733;</button>
+                    <button class="star" data-rating="4" title="Rate 4 stars">&#9733;</button>
+                    <button class="star" data-rating="5" title="Rate 5 stars">&#9733;</button>
+                  </div>
+                </div>
+
+                <form class="comment-form" id="campaignCommentForm">
+                  <input type="text" placeholder="Your name" class="comment-name" required />
+                  <textarea
+                    placeholder="Write your comment about this design..."
+                    class="comment-text"
+                    rows="3"
+                    required
+                  ></textarea>
+                  <button type="submit" class="button button-primary">Send Your Comment</button>
+                </form>
+
+                <div class="comments-list" id="campaignCommentsList"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <section class="page-panel" id="skills" data-page="skills" aria-labelledby="skillsTitle">
+        <div class="panel-head reveal">
+          <p class="eyebrow">Tools I move with</p>
+          <h2 id="skillsTitle">Skills</h2>
+          <p class="panel-copy">
+            The scale is simple: Beginner / Intermediate / Expert. For this set, the marker leans clearly toward intermediate.
+          </p>
+        </div>
+
+        <div class="skills-layout">
+          <div class="skills-list">
+            <article class="skill-card tilt-card reveal" data-percentage="87">
+              <div class="skill-top">
+                <div>
+                  <h3>Adobe Photoshop</h3>
+                  <p>Advanced level</p>
+                </div>
+                <span class="skill-icon">Ps</span>
+              </div>
+              <div class="skill-meter" aria-label="Adobe Photoshop level: 87%">
+                <span>Beginner</span>
+                <div class="meter-track"><div class="meter-fill"></div><i></i><span class="meter-percent">87%</span></div>
+                <span>Expert</span>
+              </div>
+            </article>
+
+            <article class="skill-card tilt-card reveal" data-percentage="85">
+              <div class="skill-top">
+                <div>
+                  <h3>Adobe Illustrator</h3>
+                  <p>Advanced level</p>
+                </div>
+                <span class="skill-icon">Ai</span>
+              </div>
+              <div class="skill-meter" aria-label="Adobe Illustrator level: 85%">
+                <span>Beginner</span>
+                <div class="meter-track"><div class="meter-fill"></div><i></i><span class="meter-percent">85%</span></div>
+                <span>Expert</span>
+              </div>
+            </article>
+
+            <article class="skill-card tilt-card reveal" data-percentage="80">
+              <div class="skill-top">
+                <div>
+                  <h3>CapCut (Reels Editing)</h3>
+                  <p>Advanced level</p>
+                </div>
+                <span class="skill-icon">Cc</span>
+              </div>
+              <div class="skill-meter" aria-label="CapCut level: 80%">
+                <span>Beginner</span>
+                <div class="meter-track"><div class="meter-fill"></div><i></i><span class="meter-percent">80%</span></div>
+                <span>Expert</span>
+              </div>
+            </article>
+
+            <article class="skill-card tilt-card reveal" data-percentage="20">
+              <div class="skill-top">
+                <div>
+                  <h3>Premiere Pro</h3>
+                  <p>Basic knowledge</p>
+                </div>
+                <span class="skill-icon">Pr</span>
+              </div>
+              <div class="skill-meter" aria-label="Premiere Pro level: 20%">
+                <span>Beginner</span>
+                <div class="meter-track"><div class="meter-fill"></div><i></i><span class="meter-percent">20%</span></div>
+                <span>Expert</span>
+              </div>
+            </article>
+
+            <article class="skill-card tilt-card reveal" data-percentage="20">
+              <div class="skill-top">
+                <div>
+                  <h3>After Effects</h3>
+                  <p>Basic knowledge</p>
+                </div>
+                <span class="skill-icon">Ae</span>
+              </div>
+              <div class="skill-meter" aria-label="After Effects level: 20%">
+                <span>Beginner</span>
+                <div class="meter-track"><div class="meter-fill"></div><i></i><span class="meter-percent">20%</span></div>
+                <span>Expert</span>
+              </div>
+            </article>
+          </div>
+
+          <aside class="skills-side reveal">
+            <article class="quote-card">
+              <span class="card-label">Creative approach</span>
+              <p>
+                I like tools that let me push shape, texture, motion, and typography until the design feels alive,
+                then pull it back just enough to stay clean.
+              </p>
+            </article>
+
+            <article class="stack-card tilt-card">
+              <span class="card-label">Workflow mood</span>
+              <ul class="stack-list">
+                <li>Bold composition first</li>
+                <li>Typography as a visual object</li>
+                <li>Texture and contrast for attitude</li>
+                <li>Motion and hover details for depth</li>
+              </ul>
+            </article>
+          </aside>
+        </div>
+      </section>
+
+      <section class="page-panel" id="contact" data-page="contact" aria-labelledby="contactTitle">
+        <div class="panel-head reveal">
+          <p class="eyebrow">Open for work</p>
+          <h2 id="contactTitle">Contact</h2>
+          <p class="panel-copy">
+            If you want something visual, energetic, and not built from the same old template language, let&apos;s talk.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <article class="contact-card reveal">
+            <span class="card-label">Direct lines</span>
+            <h3>Muhammed Elhady Salah</h3>
+            <p class="contact-role">Available for remote and part-time work</p>
+            <ul class="contact-list">
+              <li>
+                <span>Email</span>
+                <a href="mailto:muhammedelhady2@gmail.com">muhammedelhady2@gmail.com</a>
+              </li>
+              <li>
+                <span>Phone</span>
+                <a href="tel:+201095563650">01095563650</a>
+              </li>
+              <li>
+                <span>Focus</span>
+                <strong>Design, visuals, reels, and identity work</strong>
+              </li>
+            </ul>
+            <div class="hero-actions">
+              <a class="button button-primary" href="mailto:muhammedelhady2@gmail.com">Email Me</a>
+              <a class="button button-secondary" href="https://wa.me/201095563650" target="_blank" rel="noreferrer">WhatsApp</a>
+            </div>
+            <div class="contact-socials" aria-label="Social links">
+              <span class="card-label">Social Links</span>
+              <div class="contact-social-grid">
+                <a class="contact-social-link" href="https://www.pinterest.com/elhadymedo4/" target="_blank" rel="noreferrer">Pinterest</a>
+                <a class="contact-social-link" href="https://www.instagram.com/muhammed__elhady?igsh=dmI2cGs2eTdjZW1i" target="_blank" rel="noreferrer">Instagram</a>
+                <a class="contact-social-link" href="https://www.facebook.com/share/17Agts36uy/" target="_blank" rel="noreferrer">Facebook</a>
+              </div>
+            </div>
+          </article>
+
+          <form class="contact-form reveal" id="contactForm">
+            <label>
+              <span>Name</span>
+              <input type="text" id="contactName" placeholder="Your name" required />
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" id="contactEmail" placeholder="you@example.com" required />
+            </label>
+            <label>
+              <span>Project Type</span>
+              <input type="text" id="contactProject" placeholder="Branding, posters, reels..." required />
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea id="contactMessage" rows="5" placeholder="Tell me what you want to create..." required></textarea>
+            </label>
+            <div class="hero-actions">
+              <button type="submit" class="button button-primary">Send by Email</button>
+              <button type="button" class="button button-secondary" data-send="whatsapp">Send by WhatsApp</button>
+            </div>
+            <p class="form-note">This prepares your message directly in email or WhatsApp.</p>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p class="footer-mark">MES / digital wall edition</p>
+      <p class="footer-copy">&copy; <span id="year"></span> Muhammed Elhady Salah. Built as a bold tabbed portfolio experience.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<svg width="640" height="700" viewBox="0 0 640 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="700" rx="48" fill="#0B0B0B"/>
+  <rect x="24" y="24" width="592" height="652" rx="34" fill="url(#paint0_linear)" stroke="#FFFFFF" stroke-opacity="0.16"/>
+  <circle cx="472" cy="158" r="92" fill="#FFD600" fill-opacity="0.25"/>
+  <circle cx="166" cy="544" r="118" fill="#FFD600" fill-opacity="0.14"/>
+  <path d="M115 582C179.089 528.427 250.189 501.641 328.3 501.641C406.411 501.641 476.644 528.427 539 582V622H115V582Z" fill="#FFD600"/>
+  <ellipse cx="327.5" cy="293.5" rx="133.5" ry="152.5" fill="#F6F6F6"/>
+  <path d="M221 268C230.765 199.349 267.538 165 331.319 165C395.101 165 432.66 200.331 444 271.994C407.003 255.234 369.629 246.854 331.879 246.854C294.128 246.854 257.168 253.57 221 268Z" fill="#111111"/>
+  <path d="M246 344C246 295.399 281.176 256 324.57 256H330.43C373.824 256 409 295.399 409 344V350C409 398.601 373.824 438 330.43 438H324.57C281.176 438 246 398.601 246 350V344Z" fill="#161616"/>
+  <path d="M281 343C281 321.461 299.349 304 322 304H333C355.651 304 374 321.461 374 343V350C374 371.539 355.651 389 333 389H322C299.349 389 281 371.539 281 350V343Z" fill="#FFD600"/>
+  <path d="M257 312C267.804 295.845 283.548 284.436 304.232 277.771C324.915 271.105 346.838 271.756 370 279.724" stroke="#F6F6F6" stroke-width="10" stroke-linecap="round"/>
+  <path d="M228 118L441 95" stroke="#FFD600" stroke-width="16" stroke-linecap="round"/>
+  <path d="M411 504L548 471" stroke="#F6F6F6" stroke-width="12" stroke-linecap="round"/>
+  <text x="64" y="104" fill="#F6F6F6" font-family="Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="8">PROFILE</text>
+  <text x="64" y="650" fill="#111111" font-family="Arial, sans-serif" font-size="92" font-weight="900" letter-spacing="12">MES</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="96" y1="72" x2="540" y2="636" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A1A1A"/>
+      <stop offset="1" stop-color="#0A0A0A"/>
+    </linearGradient>
+  </defs>
+</svg>
